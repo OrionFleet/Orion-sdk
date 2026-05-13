@@ -1,0 +1,9 @@
+{
+  "entryPoints": ["src/index.ts"],
+  "out": "docs/api",
+  "plugin": [],
+  "exclude": ["**/*.test.ts", "**/mocks/**"],
+  "name": "Orion SDK Documentation",
+  "includeVersion": true,
+  "readme": "README.md"
+}
